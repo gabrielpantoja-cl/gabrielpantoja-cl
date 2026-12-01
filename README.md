@@ -1,12 +1,9 @@
 # Gabriel Pantoja
 
-Appraiser in Valdivia, Chile. Learning about rural land markets and natural capital.
+Agronomist and court appraiser in Valdivia, Chile, working on expropriations since 2011.
+
+My background is not in computer science. I learn by building small tools, and I study rural land markets and natural capital.
+
+Main project: [sig.gabrielpantoja.cl](https://github.com/gabrielpantoja-cl/sig.gabrielpantoja.cl), a map of rural land transactions in Chile ([see it live](https://sig.gabrielpantoja.cl)).
 
 [gabrielpantoja.cl](https://gabrielpantoja.cl) · [ORCID](https://orcid.org/0009-0000-1868-2028)
-
----
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)
-![PostGIS](https://img.shields.io/badge/-PostGIS-336791?logo=postgresql&logoColor=white&style=flat-square)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=flat-square)
